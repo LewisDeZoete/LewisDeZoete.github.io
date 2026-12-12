@@ -1,0 +1,63 @@
+{
+    "ingredients":
+        [
+            {
+                "section": "",
+                "items": [
+                    "250g unsalted butter",
+                    "1 cup brown sugar",
+                    "½ cup caster sugar",
+                    "½ tsp vanilla extract",
+                    "2 ¼ cup plain flour",
+                    "1 tsp bicarbonate of soda",
+                    "pinch of salt",
+                    "1 egg",
+                    "200g chocolate chips"
+                ]
+            },
+            {
+                "section": "key_ingredients",
+                "items": [
+                    "Chocolate chips",
+                    "Eggs",
+                    "Flour"
+                ]
+            }
+        ],
+    "instructions":
+        [
+            {
+                "section": "",
+                "steps": [
+                    "Add butter to a mixing bowl and put in the microwave on low for 1 minutes, it should be soft but not liquid.",
+                    "Add brown sugar, caster sugar and vanilla extract and whisk until creamy.",
+                    "Measure out the flour, bicarb soda and a pinch of salt in a measuring bowl, and sift (if you want) into the creamed butter and sugar.",
+                    "Crack in the egg and add chocolate chips, then gently fold with a spatula to combine - don't overmix!",
+                    "Cover in cling wrap and set in the fridge for at least 20 minutes or up to an hour, or in the freezer for 10 minutes at at pinch.",
+                    "Once you're ready to cook, preheat your oven to 180° and line a tray with baking paper.",
+                    "Remove your cookie dough and place tablespoon size balls on the lined baking tray - you may require two trays.",
+                    "Bake for 10 minutes, or until golden brown.",
+                    "Rest for 15 minutes to cool on the tray, then place on wire rack (parchment underneath) and cool for at least 45 minutes."
+                ]
+            }
+        ],
+    "macros":
+        {
+            "cal": "97",
+            "protein": "15g",
+            "carb": "15g",
+            "fat": "2g",
+            "fiber": "3g"
+        },
+    "recipe_info":
+        {
+            "title": "Chocolate Chip Cookies",
+            "intro": "The simplest form of chocolate chip cookies - this is the recipe that generations of Swinburne CAS Cookies'n'Code attendees have enjoyed!",
+            "vego": true,
+            "vegan": false,
+            "serves": 20,
+            "prep_time": "1/2 hours",
+            "cook_time": "10 minutes",
+            "reference": "https://github.com/swincas/cookies-n-code"
+        }
+}
