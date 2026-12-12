@@ -185,6 +185,15 @@
             ]
         },
         {
+            "recipe_filename": "Choc_chip_cookies.json",
+            "title": "Chocolate Chip Cookies",
+            "key_ingredients": [
+                "Chocolate chips",
+                "Eggs",
+                "Flour"
+            ]
+        },
+        {
             "recipe_filename": "Protein_oat_slice.json",
             "title": "Protein oat slice",
             "key_ingredients": [
